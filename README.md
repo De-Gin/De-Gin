@@ -60,20 +60,4 @@ status: Open to freelance projects
 
 </div>
 
----
 
-<!-- GITHUB STATS -->
-
-## `> Stats`
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com?user=De-Gin&theme=radical&background=0a0a0a&ring=7B2FBE&fire=7B2FBE&currStreakLabel=7B2FBE&sideLabels=ffffff&sideNums=ffffff&dates=888888&border=7B2FBE]" />
-
-</div>
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=7B2FBE&height=80&section=footer" width="100%" />
-
-</div>
